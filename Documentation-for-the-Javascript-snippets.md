@@ -1,0 +1,4 @@
+The files use the jQuery and the jQuery UI libraries, and are implemented through the "class" attribute of HTML elements. This page lists the Javascript snippets available for your use, and the instructions for using them in your online help files.  
+This information is also contained in the "documentation.html" file in the "html" folder of this repository.  
+* twistie.js: To show or hide blocks of content on click. Useful for providing additional information without otherwise breaking the flow of a bit of text in a topic. For details, see "twistie.html" in the "html" folder of this repository.  
+* fnotehovertext.js: To display the text of a footnote on mouseover. Gives readers an option to not jump up and down within the document, but rather to stay within the context of the paragraph currently being read. For details, see "fnotehovertext.html" in the "html" folder of this repository.
